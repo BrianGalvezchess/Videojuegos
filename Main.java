@@ -29,6 +29,7 @@ public class Main {
         v3.creador = "Mojang";
         v3.tipo = "videojuego";
         v3.mostrarInfo();
+        System.out.println("Este es el videojuego Minecraft");
         System.out.println("---------------");
 
         Videojuegos v4 = new Videojuegos();
