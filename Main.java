@@ -8,6 +8,7 @@ public class Main {
         v1.creador = "Nintendo";
         v1.tipo = "videojuego";
         v1.mostrarInfo();
+        System.out.println("Bienvenido a la seccion de videojuegos");
         System.out.println("---------------");
 
         Videojuegos v2 = new Videojuegos();
