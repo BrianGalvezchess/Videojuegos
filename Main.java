@@ -39,6 +39,7 @@ public class Main {
         v4.creador = "FromSoftware";
         v4.tipo = "videojuego";
         v4.mostrarInfo();
+        System.out.println("ESTE ES EL VIDEOJUEGO ELDEN RING");
         System.out.println("---------------");
 
         Videojuegos v5 = new Videojuegos();
