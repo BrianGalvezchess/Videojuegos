@@ -19,7 +19,7 @@ public class Main {
         v2.creador = "Bungie";
         v2.tipo = "videojuego";
         v2.mostrarInfo();
-        System.out.println("---------------");
+        System.out.println("-------------------");
 
         Videojuegos v3 = new Videojuegos();
         v3.nombre = "Minecraft";
