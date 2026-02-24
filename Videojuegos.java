@@ -25,7 +25,7 @@ public class Videojuegos {
         System.out.println("Año : " + this.anioSalida);
         System.out.println("Creador " + this.creador);
         System.out.println("Tipo " + this.tipo);
-        System.out.println("-------------------------");
+        System.out.println("ESTA ES LA INFORMACION DE LOS VIDEOJUEGOS TOP 20");
 
     }
 }
