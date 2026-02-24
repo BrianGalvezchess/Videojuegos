@@ -76,6 +76,7 @@ public class Main {
         v8.creador = "Naughty Dog";
         v8.tipo = "videojuego";
         v8.mostrarInfo();
+        System.out.println("Este es el videojuego mas popular de supervivencia y apocaliptica");
         System.out.println("---------------");
 
         Videojuegos v9 = new Videojuegos();
