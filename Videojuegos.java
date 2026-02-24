@@ -20,7 +20,7 @@ public class Videojuegos {
 
     //Mostrar informacion
     public void mostrarInfo(){
-        System.out.println("titulo " + this.nombre);
+        System.out.println("Titulo del Videojuego " + this.nombre);
         System.out.println("Genero " + this.genero);
         System.out.println("Año : " + this.anioSalida);
         System.out.println("Creador " + this.creador);
