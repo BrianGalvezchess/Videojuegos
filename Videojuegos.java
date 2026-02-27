@@ -12,7 +12,7 @@ public class Videojuegos {
 
     //constructor con parametros
     public Videojuegos(String nombre, String genero, int anioSalida, String creador){
-        this.nombre  =nombre;
+        this.nombre = nombre;
         this.genero = genero;
         this.anioSalida = anioSalida;
         this.creador = creador;
